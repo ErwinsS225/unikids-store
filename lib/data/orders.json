@@ -1,0 +1,144 @@
+[
+  {
+    "id": "CMD001",
+    "userId": "1",
+    "customerName": "Marie Kouamé",
+    "customerEmail": "marie.kouame@email.ci",
+    "products": [
+      { "productId": "1", "name": "Body Coton Bio - Blanc", "quantity": 2, "price": 5000 },
+      { "productId": "7", "name": "Bonnet Tricoté - Blanc", "quantity": 1, "price": 3000 }
+    ],
+    "packType": "basique",
+    "packPrice": 12500,
+    "total": 25500,
+    "status": "livree",
+    "address": "Cocody, Abidjan",
+    "phone": "+225 07 07 07 07 07",
+    "createdAt": "2024-03-20T08:30:00Z",
+    "updatedAt": "2024-03-22T14:00:00Z"
+  },
+  {
+    "id": "CMD002",
+    "userId": "2",
+    "customerName": "Fatou Diallo",
+    "customerEmail": "fatou.diallo@email.ci",
+    "products": [
+      { "productId": "5", "name": "Ensemble Naissance Premium", "quantity": 1, "price": 15000 },
+      { "productId": "10", "name": "Coffret Cadeau Luxe", "quantity": 1, "price": 25000 }
+    ],
+    "packType": "caviar",
+    "packPrice": 20000,
+    "total": 60000,
+    "status": "confirme",
+    "address": "Marcory, Abidjan",
+    "phone": "+225 05 05 05 05 05",
+    "createdAt": "2024-03-22T10:15:00Z",
+    "updatedAt": "2024-03-23T09:00:00Z"
+  },
+  {
+    "id": "CMD003",
+    "userId": "3",
+    "customerName": "Aminata Traoré",
+    "customerEmail": "aminata.traore@email.ci",
+    "products": [
+      { "productId": "6", "name": "Grenouillère Velours - Étoiles", "quantity": 2, "price": 7500 },
+      { "productId": "9", "name": "Pyjama Coton Bio - Lapin", "quantity": 1, "price": 6500 }
+    ],
+    "packType": "debout",
+    "packPrice": 16500,
+    "total": 38000,
+    "status": "attente",
+    "address": "Yopougon, Abidjan",
+    "phone": "+225 01 01 01 01 01",
+    "createdAt": "2024-03-24T14:20:00Z",
+    "updatedAt": "2024-03-24T14:20:00Z"
+  },
+  {
+    "id": "CMD004",
+    "userId": "4",
+    "customerName": "Brigitte Assi",
+    "customerEmail": "brigitte.assi@email.ci",
+    "products": [
+      { "productId": "2", "name": "Body Coton Bio - Rose", "quantity": 3, "price": 5000 },
+      { "productId": "8", "name": "Chaussons Coton - Rose", "quantity": 2, "price": 2500 }
+    ],
+    "packType": "basique",
+    "packPrice": 12500,
+    "total": 30000,
+    "status": "confirme",
+    "address": "Treichville, Abidjan",
+    "phone": "+225 04 04 04 04 04",
+    "createdAt": "2024-03-25T09:45:00Z",
+    "updatedAt": "2024-03-25T16:30:00Z"
+  },
+  {
+    "id": "CMD005",
+    "userId": "5",
+    "customerName": "Sarah Koné",
+    "customerEmail": "sarah.kone@email.ci",
+    "products": [
+      { "productId": "10", "name": "Coffret Cadeau Luxe", "quantity": 2, "price": 25000 }
+    ],
+    "packType": "caviar",
+    "packPrice": 20000,
+    "total": 70000,
+    "status": "attente",
+    "address": "Plateau, Abidjan",
+    "phone": "+225 06 06 06 06 06",
+    "createdAt": "2024-03-26T11:00:00Z",
+    "updatedAt": "2024-03-26T11:00:00Z"
+  },
+  {
+    "id": "CMD006",
+    "userId": "1",
+    "customerName": "Marie Kouamé",
+    "customerEmail": "marie.kouame@email.ci",
+    "products": [
+      { "productId": "11", "name": "Turbulette Été - Coton", "quantity": 1, "price": 9000 },
+      { "productId": "12", "name": "Bavoirs Coton Bio - Lot de 3", "quantity": 2, "price": 4500 }
+    ],
+    "packType": "debout",
+    "packPrice": 16500,
+    "total": 34500,
+    "status": "livree",
+    "address": "Cocody, Abidjan",
+    "phone": "+225 07 07 07 07 07",
+    "createdAt": "2024-03-18T15:30:00Z",
+    "updatedAt": "2024-03-20T10:00:00Z"
+  },
+  {
+    "id": "CMD007",
+    "userId": "6",
+    "customerName": "Pauline Yao",
+    "customerEmail": "pauline.yao@email.ci",
+    "products": [
+      { "productId": "4", "name": "Gilet Tricoté - Blanc", "quantity": 1, "price": 8500 },
+      { "productId": "3", "name": "Body Coton Bio - Bleu", "quantity": 2, "price": 5000 }
+    ],
+    "packType": "basique",
+    "packPrice": 12500,
+    "total": 31000,
+    "status": "attente",
+    "address": "Koumassi, Abidjan",
+    "phone": "+225 02 02 02 02 02",
+    "createdAt": "2024-03-27T08:00:00Z",
+    "updatedAt": "2024-03-27T08:00:00Z"
+  },
+  {
+    "id": "CMD008",
+    "userId": "7",
+    "customerName": "Aïcha Bamba",
+    "customerEmail": "aicha.bamba@email.ci",
+    "products": [
+      { "productId": "5", "name": "Ensemble Naissance Premium", "quantity": 1, "price": 15000 }
+    ],
+    "packType": "debout",
+    "packPrice": 16500,
+    "total": 31500,
+    "status": "confirme",
+    "address": "Adjamé, Abidjan",
+    "phone": "+225 09 09 09 09 09",
+    "createdAt": "2024-03-27T12:30:00Z",
+    "updatedAt": "2024-03-28T09:00:00Z"
+  }
+]

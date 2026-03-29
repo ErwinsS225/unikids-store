@@ -1,0 +1,37 @@
+{
+  "packs": [
+    {
+      "id": "basique",
+      "name": "Pack Basique",
+      "price": 12500,
+      "description": "Essentiels pour bébé : 2 bodies + 1 bonnet + 1 paire de chaussons",
+      "allowedCategories": ["Bodies", "Accessoires"],
+      "maxItems": 4,
+      "color": "#3B82F6"
+    },
+    {
+      "id": "debout",
+      "name": "Pack Debout",
+      "price": 16500,
+      "description": "Complet : 3 pièces au choix + accessoires offerts",
+      "allowedCategories": ["Bodies", "Grenouillères", "Pyjamas", "Accessoires"],
+      "maxItems": 5,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "caviar",
+      "name": "Pack Caviar",
+      "price": 20000,
+      "description": "Premium : Produits de luxe et coffrets cadeaux",
+      "allowedCategories": ["Ensembles", "Coffrets", "Literie"],
+      "maxItems": 6,
+      "color": "#F59E0B",
+      "minThreshold": 20000
+    }
+  ],
+  "statistics": {
+    "basique": { sold: 45, revenue: 562500 },
+    "debout": { sold: 28, revenue: 462000 },
+    "caviar": { sold: 12, revenue: 240000 }
+  }
+}

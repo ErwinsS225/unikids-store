@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Marie Kouamé",
+    "email": "marie.kouame@email.ci",
+    "phone": "+225 07 07 07 07 07",
+    "address": "Cocody, Abidjan",
+    "registeredAt": "2024-01-10T08:00:00Z",
+    "totalOrders": 2,
+    "totalSpent": 60000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "2",
+    "name": "Fatou Diallo",
+    "email": "fatou.diallo@email.ci",
+    "phone": "+225 05 05 05 05 05",
+    "address": "Marcory, Abidjan",
+    "registeredAt": "2024-01-15T10:30:00Z",
+    "totalOrders": 1,
+    "totalSpent": 60000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "3",
+    "name": "Aminata Traoré",
+    "email": "aminata.traore@email.ci",
+    "phone": "+225 01 01 01 01 01",
+    "address": "Yopougon, Abidjan",
+    "registeredAt": "2024-02-01T14:00:00Z",
+    "totalOrders": 1,
+    "totalSpent": 38000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "4",
+    "name": "Brigitte Assi",
+    "email": "brigitte.assi@email.ci",
+    "phone": "+225 04 04 04 04 04",
+    "address": "Treichville, Abidjan",
+    "registeredAt": "2024-02-10T09:00:00Z",
+    "totalOrders": 1,
+    "totalSpent": 30000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "5",
+    "name": "Sarah Koné",
+    "email": "sarah.kone@email.ci",
+    "phone": "+225 06 06 06 06 06",
+    "address": "Plateau, Abidjan",
+    "registeredAt": "2024-02-15T11:30:00Z",
+    "totalOrders": 1,
+    "totalSpent": 70000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "6",
+    "name": "Pauline Yao",
+    "email": "pauline.yao@email.ci",
+    "phone": "+225 02 02 02 02 02",
+    "address": "Koumassi, Abidjan",
+    "registeredAt": "2024-02-20T16:00:00Z",
+    "totalOrders": 1,
+    "totalSpent": 31000,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "7",
+    "name": "Aïcha Bamba",
+    "email": "aicha.bamba@email.ci",
+    "phone": "+225 09 09 09 09 09",
+    "address": "Adjamé, Abidjan",
+    "registeredAt": "2024-03-01T08:30:00Z",
+    "totalOrders": 1,
+    "totalSpent": 31500,
+    "isActive": true,
+    "isBlocked": false
+  },
+  {
+    "id": "8",
+    "name": "Test User Bloqué",
+    "email": "test.blocked@email.ci",
+    "phone": "+225 00 00 00 00 00",
+    "address": "Inconnu",
+    "registeredAt": "2024-01-05T10:00:00Z",
+    "totalOrders": 0,
+    "totalSpent": 0,
+    "isActive": false,
+    "isBlocked": true
+  }
+]
